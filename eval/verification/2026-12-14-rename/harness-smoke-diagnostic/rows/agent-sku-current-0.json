@@ -1,0 +1,97 @@
+{
+  "case_id": "agent-sku",
+  "layer": "agent",
+  "mode": "workflow",
+  "repetition": 0,
+  "checks": {},
+  "passed": false,
+  "error": "PermissionDeniedError",
+  "usage": [
+    {
+      "kind": "business",
+      "input_tokens": null,
+      "output_tokens": null,
+      "elapsed_ms": 171.99999978765845,
+      "request_context": {
+        "system_estimated_tokens": 4442,
+        "state_estimated_tokens": 0,
+        "product_estimated_tokens": 0,
+        "history_estimated_tokens": 494,
+        "tool_schema_estimated_tokens": 8556,
+        "reason": "buyer_request",
+        "visible_evidence_answer": false,
+        "recovery_attempt": 0
+      },
+      "prompt_cache": {
+        "model": "qwen3.7-flash-2026-07-15",
+        "response_model": null,
+        "response_model_matches": null,
+        "response_model_conflict": false,
+        "protocol_status": "unknown",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": null,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "f532e0d10252aadc22663513b08a388af837d0cdabc488b39bb9a1ca35bd11f7",
+        "prefix_tools_hash": "0e748017fa18b2092033a988ab5e2f6ee155857ba2cf846d2a7c12e29b30f822",
+        "prefix_message_count": 3,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3.7-flash-2026-07-15|https://dashscope.aliyuncs.com/compatible-mode/v1/",
+        "requested_model": "qwen3.7-flash-2026-07-15",
+        "response_models": [],
+        "response_model_matches": null,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    }
+  ],
+  "round_metrics": [
+    {
+      "elapsed_ms": 1563.0000000819564,
+      "compacted": false,
+      "model_calls": 1
+    }
+  ],
+  "compaction_metrics": [],
+  "elapsed_ms": 1921.9999997876585,
+  "transcript": [
+    {
+      "user": "本次预算300元人民币，寄到中国，只读选购。请调用商品检索核对 P1003-S1 石墨黑的当前单价、库存与到手价。",
+      "assistant": ""
+    }
+  ],
+  "events": [],
+  "tool_trace": [],
+  "context_diagnostics": [],
+  "lookup_calls": 0,
+  "compactions": {
+    "policy_version": "layered-v4",
+    "reason": "pressure",
+    "before_tokens": 12833,
+    "after_tokens": 12833,
+    "archived_results": 0,
+    "summary_changed": false,
+    "elapsed_ms": 0,
+    "status": "noop"
+  },
+  "scope": "生产 MainAgentFactory 和真实本地交易工具；合成目录、隔离 SQLite；非浏览器/外部检索验收",
+  "strategy": "current",
+  "critical": true,
+  "title": "精确 SKU 核验与更新预算",
+  "evidence_trace": "traces/agent-sku-current-0.jsonl"
+}
